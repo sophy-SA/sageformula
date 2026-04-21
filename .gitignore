@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.spec
+
+# 仮想環境
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# テスト・実行データ（リポジトリには含めない）
+symbolic_regression_app/input/*
+!symbolic_regression_app/input/.gitkeep
+symbolic_regression_app/output/*
+!symbolic_regression_app/output/.gitkeep
