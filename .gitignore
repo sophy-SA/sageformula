@@ -21,7 +21,20 @@ env/
 Thumbs.db
 
 # テスト・実行データ（リポジトリには含めない）
-symbolic_regression_app/input/*
-!symbolic_regression_app/input/.gitkeep
-symbolic_regression_app/output/*
-!symbolic_regression_app/output/.gitkeep
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# リポジトリ外作業用ファイル（誤コミット防止）
+~BROMIUM/
+0_*.txt
+1_SymbolicRegression*
+2_Cursor*
+3_full_featured_sr.py
+Symbolic_Regression_Report.docx
+作業*.txt
+実行*.txt
+引継ぎ*プロンプト*.txt
+引継ぎ指示の*.txt
+引継ぎ開始*.txt
